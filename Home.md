@@ -1,1 +1,1 @@
-Welcome to the NG+3 wiki!
+Please go to https://ng-plus-plus-plus.fandom.com/wiki/NG%2B%2B%2B_Wiki.
